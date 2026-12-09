@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en" data-lighting="day">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vitali Gretschko · Professor of Economics · Maximum Signaling</title>
+  <meta name="description"
+    content="Vitali Gretschko holds the Chair of Sustainable Market Design at the University of Münster. He studies auctions, mechanism design, and contracts—in theory, in the lab, and in the wild." />
+  <link rel="canonical" href="https://vgretschko.github.io/studio/" />
+  <meta name="theme-color" content="#f4efe6" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Vitali Gretschko · Professor of Economics" />
+  <meta property="og:description"
+    content="Auctions, mechanism design, and contracts—in theory, in the lab, and in the wild. Chair of Sustainable Market Design, University of Münster." />
+  <meta property="og:url" content="https://vgretschko.github.io/studio/" />
+  <meta property="og:image" content="https://vgretschko.github.io/studio/assets/hero-hall-day.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add("js");
+      var m = null;
+      try { m = localStorage.getItem("vg-studio-lighting"); } catch (e) { }
+      if (m !== "day" && m !== "night") m = "day";
+      d.setAttribute("data-lighting", m);
+      if (!location.hash) { try { localStorage.setItem("vg-view", "studio"); } catch (e) { } }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="studio.css?v=2" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vitali Gretschko",
+    "honorificPrefix": "Prof. Dr.",
+    "jobTitle": "Professor of Economics, Chair of Sustainable Market Design",
+    "worksFor": { "@type": "CollegeOrUniversity", "name": "University of Münster" },
+    "email": "mailto:vitali.gretschko@wiwi.uni-muenster.de",
+    "telephone": "+49 251 83-25007",
+    "url": "https://vgretschko.github.io/studio/",
+    "image": "https://vgretschko.github.io/assets/portrait.jpg",
+    "knowsAbout": ["Auction theory", "Mechanism design", "Market design", "Contract theory", "Procurement"],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=HYlvMhkAAAAJ",
+      "https://ideas.repec.org/f/pgr766.html",
+      "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1953711",
+      "https://www.linkedin.com/in/vitali-gretschko/",
+      "https://github.com/vgretschko",
+      "https://www.wiwi.uni-muenster.de/sumade/en/team/vitali-gretschko"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand" href="#top" aria-label="Vitali Gretschko, top">
+        <span class="brand-mark">VG<span class="brand-dot">.</span></span>
+        <span class="brand-badge">Maximum Signaling</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#pillars">Pillars</a>
+        <a href="#monographs">Research</a>
+        <a href="#salon">Dead Referees</a>
+        <a href="#practice">Consulting</a>
+        <a href="#about">About</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="head-actions">
+        <button id="btn-lighting" class="pill-btn" type="button" aria-label="Toggle morning and evening lighting">
+          <span id="lighting-icon" aria-hidden="true">☀</span>
+          <span id="lighting-label">Morning</span>
+        </button>
+
+        <button id="btn-palette" class="pill-btn mono" type="button" aria-label="Open command palette (Cmd+K)">⌘K</button>
+
+        <div class="views-wrap">
+          <button id="btn-views" class="pill-btn" type="button" aria-haspopup="true" aria-expanded="false">
+            Views <span aria-hidden="true">▾</span>
+          </button>
+          <div id="views-menu" class="views-menu" hidden role="menu" aria-label="Homepage versions">
+            <p class="views-menu-title">Choose your mechanism</p>
+            <a href="../simple/" role="menuitem">
+              <b>Straight up</b>
+              <small>Just the CV and the papers. Zero signaling.</small>
+            </a>
+            <a href="../fancy/" role="menuitem">
+              <b>Fancy schmancy</b>
+              <small>Four editorial themes &amp; ⌘K command palette.</small>
+            </a>
+            <a href="../office/" role="menuitem">
+              <b>Old school (1994)</b>
+              <small>Chair Manager ’94 pixel-art office simulation.</small>
+            </a>
+            <a href="./" class="vm-active" role="menuitem" aria-current="page">
+              <b>Maximum signaling (here)</b>
+              <small>Illustrated gallery edition with ten oil portraits of dead referees.</small>
+            </a>
+            <a href="../?choose" role="menuitem">
+              <b>Back to the lobby</b>
+              <small>Compare all four doors side by side.</small>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ ACT 1: LAYERED PARALLAX HERO ============ -->
+    <section class="hero-wrap" id="top" aria-label="Introduction">
+      <div class="hero-viewport" id="hero-viewport">
+        <div class="hero-canvas">
+          <div class="hero-stage" id="hero-stage">
+
+          <!-- Background architectural hall (morning / evening lighting) -->
+          <div class="hero-layer layer-bg">
+            <img class="hero-bg-img hero-bg-day" src="assets/hero-hall-day.webp" width="1344" height="756"
+              alt="Sunlit Münster sandstone arches meeting a sweeping oxidized Corten steel wall with brass equilibrium lines inlaid in the travertine floor"
+              fetchpriority="high" />
+            <img class="hero-bg-img hero-bg-night" src="assets/hero-hall-night.webp" width="1344" height="756"
+              alt="Evening gallery view of the architectural hall illuminated by warm amber spotlights" />
+            <div class="hero-scrim" aria-hidden="true"></div>
+          </div>
+
+          <!-- Suspended kinetic Dutch-auction mechanism -->
+          <div class="hero-layer layer-mechanism">
+            <img class="hero-mechanism-img" src="assets/hero-mechanism.webp" width="960" height="960"
+              alt="Suspended brushed-brass armillary kinetic sculpture with descending Dutch-auction clock dial" />
+          </div>
+
+          <!-- Portrait -->
+          <div class="hero-layer layer-subject">
+            <div class="hero-vitali-wrap">
+              <div class="hero-vitali-glow" aria-hidden="true"></div>
+              <img class="hero-vitali-img" src="assets/hero-vitali.webp" width="864" height="1152"
+                alt="Portrait of Prof. Dr. Vitali Gretschko"
+                fetchpriority="high" />
+            </div>
+          </div>
+
+          <!-- Editorial typography -->
+          <div class="hero-layer layer-type">
+            <div class="hero-copy">
+              <p class="hero-eyebrow">Professor of Economics · University of Münster</p>
+              <h1 class="hero-title">Vitali<br><em>Gretschko</em></h1>
+              <p class="hero-lede">
+                I design the rules of markets so that self-interested people accidentally do the right thing.
+                My research covers <strong>auction theory</strong>, <strong>mechanism design</strong>, and
+                <strong>contracts</strong>—proved on paper, tested on actual humans in the lab, and deployed in
+                billion-euro spectrum and energy auctions where getting the rules wrong is frowned upon.
+              </p>
+              <div class="hero-ctas">
+                <a class="btn btn-primary" href="../Supporting%20Documents/CV.pdf" download>Download CV (PDF)</a>
+                <a class="btn btn-glass" href="#monographs">Selected Research</a>
+                <a class="btn btn-glass" href="https://scholar.google.com/citations?user=HYlvMhkAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+              </div>
+              <div class="hero-chips">
+                <span class="hero-chip">Chair of Sustainable Market Design</span>
+                <a class="hero-chip" href="#practice">Consulting: open for interesting problems →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Foreground depth props -->
+          <div class="hero-layer layer-props">
+            <img class="hero-prop-gavel" src="assets/hero-gavel.webp" width="768" height="768"
+              alt="Walnut and brushed brass auctioneer gavel" />
+            <img class="hero-prop-contract" src="assets/hero-contract.webp" width="768" height="768"
+              alt="Parchment contract sealed with crimson wax and a brass fountain pen" />
+          </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACT 2: THREE PILLARS ============ -->
+    <section class="section" id="pillars">
+      <div class="sec-head reveal">
+        <div>
+          <p class="sec-kicker">01 · Three Worlds, One Equilibrium</p>
+          <h2 class="sec-title">In theory, in the lab, <em>and in the wild.</em></h2>
+        </div>
+        <p class="sec-sub">
+          Because theorems occasionally misbehave when exposed to actual humans, my work moves continuously
+          from mathematical axioms to controlled bidding booths to multibillion-euro public markets.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card reveal">
+          <div class="pillar-art">
+            <img class="cutout" src="assets/pillar-theory.webp" width="800" height="800" loading="lazy"
+              alt="Floating sculptural travertine and slate miniature diorama with chalk-etched equilibrium archway and intersecting brass curves" />
+          </div>
+          <p class="pillar-num">Pillar I · Theory</p>
+          <h3>In Theory</h3>
+          <p>
+            Robust auction equilibria when beliefs are unknown, dynamic procurement under incomplete
+            contracts, and axiomatic stability when nobody can commit not to renegotiate five minutes later.
+          </p>
+          <div class="pillar-meta">Theoretical Economics · Management Science · RAND · JPE (R&amp;R)</div>
+        </article>
+
+        <article class="pillar-card reveal">
+          <div class="pillar-art">
+            <img class="cutout" src="assets/pillar-lab.webp" width="800" height="800" loading="lazy"
+              alt="Floating sculptural laboratory diorama with smoked-glass experimental decision cubicles, glowing amber lamps, and a central brass timer" />
+          </div>
+          <p class="pillar-num">Pillar II · Laboratory</p>
+          <h3>In the Laboratory</h3>
+          <p>
+            Bringing both students and seasoned procurement managers into controlled experiments to test
+            why smart people over-acquire useless information, how social norms deter entry, and why chatting
+            with suppliers raises prices.
+          </p>
+          <div class="pillar-meta">Journal of Public Economics · Experimental Economics · ZEW DP 25-039</div>
+        </article>
+
+        <article class="pillar-card reveal">
+          <div class="pillar-art">
+            <img class="cutout" src="assets/pillar-wild.webp" width="800" height="800" loading="lazy"
+              alt="Floating sculptural landscape diorama with brass 5G spectrum spire, offshore wind turbine, European gables, and Corten bridge over faceted cobalt water" />
+          </div>
+          <p class="pillar-num">Pillar III · Real Markets</p>
+          <h3>In the Wild</h3>
+          <p>
+            Outside the ivory tower, the math stays the same—only the stakes carry more zeros. European 5G
+            spectrum bidding wars, coal phase-out and offshore-wind auctions, emergency gas storage, Bundesliga
+            TV rights, and fair food-bank allocations.
+          </p>
+          <div class="pillar-meta">FCC · Bundesnetzagentur · OECD / DG REFORM · Tafel Deutschland</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ACT 3: FLAGSHIP MONOGRAPHS + AI SPOTLIGHT ============ -->
+    <div class="section-band">
+      <section class="section" id="monographs">
+        <div class="sec-head reveal">
+          <div>
+            <p class="sec-kicker">02 · Flagship Monographs</p>
+            <h2 class="sec-title">Selected works, <em>bound in edition.</em></h2>
+          </div>
+          <p class="sec-sub">
+            Click any cover to inspect the abstract, copy BibTeX, or open the paper directly.
+          </p>
+        </div>
+
+        <div class="monographs-grid">
+          <article class="mono-card reveal">
+            <button class="mono-cover-btn" type="button" data-open-mono="stable" aria-label="Read details for Stable Contracts under Renegotiation">
+              <img src="assets/paper-stable.webp" width="768" height="1024" loading="lazy"
+                alt="Editorial monograph cover: Stable Contracts under Renegotiation showing parchment scrolls joined by a stretched golden wax seal" />
+              <span class="mono-badge">R&amp;R · JPE</span>
+            </button>
+            <div class="mono-body">
+              <p class="mono-venue">Journal of Political Economy · R&amp;R</p>
+              <h3>Stable Contracts under Renegotiation</h3>
+              <p class="mono-authors">with Achim Wambach · Oct 2026</p>
+              <div class="mono-actions">
+                <a class="plink" href="../papers/stable-contracts-under-renegotiation.pdf" target="_blank" rel="noopener">PDF</a>
+                <button class="plink bib-btn" type="button" data-bib="stable">BibTeX</button>
+                <button class="plink" type="button" data-open-mono="stable">Abstract</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="mono-card reveal">
+            <button class="mono-cover-btn" type="button" data-open-mono="te2024" aria-label="Read details for Worst-Case Equilibria in First-Price Auctions">
+              <img src="assets/paper-worstcase.webp" width="768" height="1024" loading="lazy"
+                alt="Editorial monograph cover: Worst-Case Equilibria showing a cut glass prism splitting light across a sealed bid envelope" />
+              <span class="mono-badge">2024</span>
+            </button>
+            <div class="mono-body">
+              <p class="mono-venue">Theoretical Economics</p>
+              <h3>Worst-Case Equilibria in First-Price Auctions</h3>
+              <p class="mono-authors">with Helene Mass · 19(1), 61–93</p>
+              <div class="mono-actions">
+                <a class="plink" href="https://doi.org/10.3982/te4555" target="_blank" rel="noopener">Paper</a>
+                <button class="plink bib-btn" type="button" data-bib="te2024">BibTeX</button>
+                <button class="plink" type="button" data-open-mono="te2024">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="mono-card reveal">
+            <button class="mono-cover-btn" type="button" data-open-mono="ms2022" aria-label="Read details for Incomplete Contracts in Multi-period Procurement">
+              <img src="assets/paper-incomplete.webp" width="768" height="1024" loading="lazy"
+                alt="Editorial monograph cover: Incomplete Contracts showing receding stone and Corten arches completed with golden wireframes" />
+              <span class="mono-badge">2022</span>
+            </button>
+            <div class="mono-body">
+              <p class="mono-venue">Management Science</p>
+              <h3>Incomplete Contracts in Multi-period Procurement</h3>
+              <p class="mono-authors">with Martin Pollrich · 68(7), 5146–5161</p>
+              <div class="mono-actions">
+                <a class="plink" href="https://doi.org/10.1287/mnsc.2021.4123" target="_blank" rel="noopener">Paper</a>
+                <button class="plink bib-btn" type="button" data-bib="ms2022">BibTeX</button>
+                <button class="plink" type="button" data-open-mono="ms2022">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="mono-card reveal">
+            <button class="mono-cover-btn" type="button" data-open-mono="jpube2022" aria-label="Read details for Social Norms, Sanctions, and Conditional Entry">
+              <img src="assets/paper-norms.webp" width="768" height="1024" loading="lazy"
+                alt="Editorial monograph cover: Social Norms showing a bronze figurine on a golden threshold line surrounded by terracotta figures" />
+              <span class="mono-badge">2022</span>
+            </button>
+            <div class="mono-body">
+              <p class="mono-venue">Journal of Public Economics</p>
+              <h3>Social Norms, Sanctions, and Conditional Entry</h3>
+              <p class="mono-authors">with Riehm, Fugger, Gillen, Werner · 212</p>
+              <div class="mono-actions">
+                <a class="plink" href="https://doi.org/10.1016/j.jpubeco.2022.104701" target="_blank" rel="noopener">Paper</a>
+                <button class="plink bib-btn" type="button" data-bib="jpube2022">BibTeX</button>
+                <button class="plink" type="button" data-open-mono="jpube2022">Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Dual Spotlight: Communication Experiment + AI × Economics -->
+        <div class="spotlight-grid">
+          <article class="spot-card reveal">
+            <div>
+              <p class="spot-tag">Working paper · ZEW DP 25-039 (2025)</p>
+              <h3>Auctions vs. Negotiations: The Role of Communication</h3>
+              <p>
+                Procurement managers love to tell you that “talking to suppliers builds trust and lowers prices.”
+                We brought experienced procurement professionals into a controlled experiment to check. Spoiler:
+                communication systematically raises prices. If you want a friendly chat, go to a bar; if you want
+                low prices, hold a silent auction.
+              </p>
+            </div>
+            <div class="mono-actions">
+              <a class="plink" href="https://www.zew.de/PU95635" target="_blank" rel="noopener">Read Paper →</a>
+              <button class="plink bib-btn" type="button" data-bib="avn">BibTeX</button>
+            </div>
+          </article>
+
+          <article class="spot-card spot-ai reveal">
+            <div>
+              <p class="spot-tag">In progress · AI × Economics</p>
+              <h3>Large Language Models and Dominant Strategies</h3>
+              <p>
+                with Jasmina Simon · Teaching silicon brains to play 80-year-old games, and figuring out why a
+                trillion parameters still occasionally fall for the winner’s curse.
+              </p>
+              <div class="mono-actions" style="margin-top: 16px;">
+                <a class="btn btn-solid" href="../ai-econ-research/">Explore AI × Economics Hub →</a>
+                <a class="plink" href="https://vgretschko.github.io/prisoners-dilemma-game/" target="_blank" rel="noopener">Play Prisoner’s Dilemma</a>
+              </div>
+            </div>
+            <div class="spot-ai-art">
+              <img class="cutout" src="assets/ai-sculpture.webp" width="768" height="768" loading="lazy"
+                alt="Transparent sculptural smoked-glass neural icosahedron hovering above a travertine and slate 2x2 game-theory payoff board" />
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ ACT 4: GRAND PORTRAIT SALON — 10 DEAD REFEREES ============ -->
+    <section class="salon-band" id="salon" aria-labelledby="salon-heading">
+      <div class="section">
+        <div class="sec-head reveal">
+          <div>
+            <p class="sec-kicker">03 · The Grand Salon of Posthumous Referees</p>
+            <h2 class="sec-title" id="salon-heading">Peer review from <em>beyond the grave.</em></h2>
+          </div>
+          <p class="sec-sub">
+            Ten historical luminaries who missed our referee deadline, yet still have strong opinions on my actual theorems.
+          </p>
+        </div>
+
+        <div class="salon-stage reveal" id="salon-stage" aria-live="polite">
+          <div class="gilt-frame">
+            <div class="gilt-mat">
+              <div class="gilt-canvas">
+                <img id="salon-img" src="assets/ref-jefferson.webp" width="720" height="960"
+                  alt="Old Master oil portrait of Thomas Jefferson holding a crimson wax-sealed bid envelope over a map" />
+              </div>
+            </div>
+            <div class="gilt-plaque" id="salon-plaque">Thomas Jefferson · 1743–1826</div>
+          </div>
+
+          <div class="salon-quote-col">
+            <div class="salon-counter">
+              <span id="salon-num">PORTRAIT 01 / 10</span>
+              <span>·</span>
+              <span>REFEREE REPORT</span>
+            </div>
+            <blockquote class="salon-quote" id="salon-quote">
+              “I doubled the size of the United States in a backroom negotiation and only informed Congress once the receipt was signed. Gretschko &amp; Wambach prove precisely why that worked: when nobody is watching, a buyer can strike the deal of the millennium. If Congress is watching you, however, do yourself a favor and run an auction.”
+            </blockquote>
+            <div class="salon-meta">
+              <span class="salon-who" id="salon-who">Thomas Jefferson</span>
+              <span class="salon-bio" id="salon-bio">1743–1826 · Third President of the United States, enthusiastic real estate buyer</span>
+              <a class="salon-paper-link" id="salon-paper" href="#pub-rand2016">on “Procurement under Public Scrutiny” · RAND 2016 →</a>
+            </div>
+            <div class="salon-controls">
+              <button class="salon-btn" id="salon-prev" type="button" aria-label="Previous posthumous referee">← Previous</button>
+              <button class="salon-btn" id="salon-next" type="button" aria-label="Next posthumous referee">Next →</button>
+              <button class="salon-btn" id="salon-auto" type="button" aria-pressed="true">Auto-tour: On</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- All 10 Portraits Thumbnail Strip -->
+        <div class="salon-strip reveal" id="salon-strip" role="tablist" aria-label="Select a historical referee portrait"></div>
+
+        <p class="salon-disclaimer">
+          Fictional quotes, real theorems—none of these ten people answered our referee requests in time.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ ACT 5: CONSULTING & REAL-WORLD PRACTICE ============ -->
+    <section class="section" id="practice">
+      <div class="sec-head reveal">
+        <div>
+          <p class="sec-kicker">04 · Consulting &amp; Policy</p>
+          <h2 class="sec-title">The stakes have <em>more zeros.</em></h2>
+        </div>
+        <p class="sec-sub">
+          For fifteen years, I have helped bidders, regulators, ministries, and corporations translate mechanism
+          design into better rules and sharper bidding strategies. If you have an allocation problem or an auction
+          that isn’t behaving, <a class="text-link" href="mailto:vitali.gretschko@wiwi.uni-muenster.de">my inbox is open.</a>
+        </p>
+      </div>
+
+      <div class="practice-grid">
+        <article class="practice-card reveal">
+          <div class="practice-top">
+            <span class="practice-index">01 · TELECOM</span>
+            <div class="practice-sculpture">
+              <img class="cutout" src="assets/icon-spectrum.webp" width="640" height="640" loading="lazy"
+                alt="Sculptural brass frequency spire with smoked glass signal rings" />
+            </div>
+          </div>
+          <h3>Spectrum auctions</h3>
+          <p>Advised telecom operators and regulators in high-stakes frequency auctions across Germany, Luxembourg, Poland, and Georgia, alongside an FCC filing on spectrum aggregation limits for the US incentive auction.</p>
+        </article>
+
+        <article class="practice-card reveal">
+          <div class="practice-top">
+            <span class="practice-index">02 · TRANSITION</span>
+            <div class="practice-sculpture">
+              <img class="cutout" src="assets/icon-energy.webp" width="640" height="640" loading="lazy"
+                alt="Sculptural travertine and brass offshore wind turbine rising from a faceted cobalt glass wave" />
+            </div>
+          </div>
+          <h3>Energy &amp; climate</h3>
+          <p>Advised bidders in Germany’s coal phase-out auctions and in UK and US offshore-wind lease auctions. Co-designed market rules for emergency gas storage and the 2030–2050 electricity market, because decarbonization is hard enough without bad auction formats.</p>
+        </article>
+
+        <article class="practice-card reveal">
+          <div class="practice-top">
+            <span class="practice-index">03 · B2B STRATEGY</span>
+            <div class="practice-sculpture">
+              <img class="cutout" src="assets/icon-industry.webp" width="640" height="640" loading="lazy"
+                alt="Interlocking oxidized Corten steel, titanium, and brass gears with precision calipers" />
+            </div>
+          </div>
+          <h3>Industry &amp; strategic procurement</h3>
+          <p>Applied game theory, negotiation design, and B2B procurement architecture for BMW, Porsche, BOSCH, Mann + Hummel, Cimpress, and others—saving clients from the expensive habit of winging it.</p>
+        </article>
+
+        <article class="practice-card reveal">
+          <div class="practice-top">
+            <span class="practice-index">04 · SOCIAL MARKETS</span>
+            <div class="practice-sculpture">
+              <img class="cutout" src="assets/icon-social.webp" width="640" height="640" loading="lazy"
+                alt="Balanced brushed brass scale holding terracotta building blocks and sculpted bread loaves" />
+            </div>
+          </div>
+          <h3>Public sector &amp; social markets</h3>
+          <p>Markets don’t always need money to clear. I helped design fair allocation mechanisms for food bank donations (Tafel Deutschland) and municipal kindergarten places, as well as public construction procurement (BBSR) and digital identity ecosystems (Federal Chancellery).</p>
+        </article>
+
+        <article class="practice-card reveal">
+          <div class="practice-top">
+            <span class="practice-index">05 · INSTITUTIONS</span>
+            <div class="practice-sculpture">
+              <img class="cutout" src="assets/icon-global.webp" width="640" height="640" loading="lazy"
+                alt="Sculptural brass desk armillary sphere around a dark slate globe with gold continents" />
+            </div>
+          </div>
+          <h3>Governments &amp; international</h3>
+          <p>Optimized the bulk procurement of millions of textbooks for Brazil’s public school system, helped reform the Swedish Public Employment Service (with the OECD and EU DG REFORM), and advised the Georgian telecom regulator.</p>
+        </article>
+
+        <article class="practice-card reveal">
+          <div class="practice-top">
+            <span class="practice-index">06 · BROADCAST RIGHTS</span>
+            <div class="practice-sculpture">
+              <img class="cutout" src="assets/icon-sports.webp" width="640" height="640" loading="lazy"
+                alt="Sculptural brass broadcast lens fused with a Corten and brass hexagonal football emblem" />
+            </div>
+          </div>
+          <h3>Media &amp; sports rights</h3>
+          <p>Advised a major broadcaster in the 2016 Bundesliga TV rights auction—an environment where a single tweak to the tie-breaking or package rules can swing the price by hundreds of millions of euros.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ACT 6: ABOUT & TRAJECTORY ============ -->
+    <div class="section-band">
+      <section class="section" id="about">
+        <div class="sec-head reveal">
+          <div>
+            <p class="sec-kicker">05 · Biography &amp; Trajectory</p>
+            <h2 class="sec-title">Mathematician turned <em>market designer.</em></h2>
+          </div>
+          <p class="sec-sub">From Münster to Cologne, Yale, Mannheim, ZEW, and back to Westphalia.</p>
+        </div>
+
+        <figure class="muenster-banner reveal" style="margin: 0 0 clamp(32px, 4.5vw, 52px);">
+          <img src="assets/about-muenster.webp" width="1344" height="756" loading="lazy"
+            alt="Golden-hour architectural panorama blending Münster Prinzipalmarkt sandstone gables with a modern Corten steel pavilion" />
+          <figcaption class="muenster-caption">
+            <span>Chair of Sustainable Market Design · University of Münster</span>
+            <span>Am Stadtgraben 9 · Westphalia</span>
+          </figcaption>
+        </figure>
+
+        <div class="about-grid">
+          <div class="about-bio reveal">
+            <p class="bio-lead">
+              I am an economic theorist working on auctions, mechanism design, and contracts. Because theorems
+              occasionally misbehave when exposed to actual humans, I also test them in the laboratory and deploy
+              them in real-world markets.
+            </p>
+            <p>
+              Since 2023, I have held the Chair of Sustainable Market Design at the University of Münster. Before
+              returning to Westphalia, I was a tenured Professor of Market Design at the University of Mannheim and
+              headed the Market Design research group at ZEW Mannheim, where we spent seven years turning game theory
+              into public policy and corporate strategy.
+            </p>
+            <p>
+              My research asks a simple question: How do the rules of the game shape the behavior of the players?
+              Specifically, I study when auctions beat face-to-face negotiations (almost always, if you’re the buyer),
+              how to write contracts when everyone knows they will be renegotiated five minutes later, why smart people
+              pay for useless information, and how to stop procurement managers from quietly favoring their golf buddies.
+              These papers have found homes in <em>Management Science</em>, <em>AEJ: Microeconomics</em>,
+              <em>Theoretical Economics</em>, the <em>RAND Journal of Economics</em>, and the
+              <em>Journal of Public Economics</em>.
+            </p>
+            <p>
+              Outside the ivory tower, the math stays the same, though the stakes have more zeros. I have advised
+              telecom bidders and regulators in multibillion-euro spectrum auctions across Europe, designed allocation
+              mechanisms for food banks and municipal kindergarten spots, and helped major industrial firms rethink how
+              they buy and sell. I originally trained as a mathematician in Münster before defecting to economics for my
+              doctorate in Cologne, with research stops at Yale, FU Berlin, and Bonn.
+            </p>
+
+            <h3 class="mini-label">Recognition</h3>
+            <ul class="chips">
+              <li>Capital: “Top 40 unter 40”, 2021</li>
+              <li>Capital: Top 10 young economists, 2021</li>
+              <li>WirtschaftsWoche: “Next Generation”</li>
+              <li>Fulbright alumnus (Yale)</li>
+              <li>Liaison professor, Studienstiftung</li>
+            </ul>
+
+            <h3 class="mini-label">Selected funders</h3>
+            <p class="funders">
+              NWO · BMBF · Kopernikus / SynErgie (I &amp; II) · Volkswagen Stiftung · Leibniz Association · BMEL · European Commission (DG REFORM)
+            </p>
+          </div>
+
+          <div class="reveal">
+            <h3 class="mini-label" style="margin-top: 0;">Trajectory (2002–Present)</h3>
+            <ol class="timeline">
+              <li><span class="tl-when">2023–</span><div class="tl-what"><strong>Professor of Economics</strong><br>Chair of Sustainable Market Design, University of Münster</div></li>
+              <li><span class="tl-when">2017–23</span><div class="tl-what"><strong>Professor of Market Design</strong><br>University of Mannheim · tenured 2023</div></li>
+              <li><span class="tl-when">2016–23</span><div class="tl-what"><strong>Head, Market Design unit</strong><br>ZEW (Leibniz Centre for European Economic Research)</div></li>
+              <li><span class="tl-when">2014–16</span><div class="tl-what"><strong>Akademischer Rat</strong><br>University of Cologne</div></li>
+              <li><span class="tl-when">2013–14</span><div class="tl-what"><strong>Project manager</strong><br>TWS Partners (market design &amp; negotiation strategy)</div></li>
+              <li><span class="tl-when">2011–12</span><div class="tl-what"><strong>Visiting researcher</strong><br>Yale University (Fulbright)</div></li>
+              <li><span class="tl-when">2009–12</span><div class="tl-what"><strong>Doctorate in Economics</strong><br>University of Cologne</div></li>
+              <li><span class="tl-when">2008–09</span><div class="tl-what"><strong>IT consultant</strong><br>Accenture</div></li>
+              <li><span class="tl-when">2002–07</span><div class="tl-what"><strong>Diploma in Mathematics</strong><br>University of Münster</div></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ ACT 7: COMPLETE PUBLICATION ARCHIVE ============ -->
+    <section class="section" id="research">
+      <div class="sec-head reveal">
+        <div>
+          <p class="sec-kicker">06 · Complete Publication Archive</p>
+          <h2 class="sec-title">All papers, reports &amp; <em>works in progress.</em></h2>
+        </div>
+        <p class="sec-sub">
+          Filter by category, search by coauthor or journal, or copy BibTeX directly—and check whether your paper is cited.
+        </p>
+      </div>
+
+      <div class="pub-toolbar reveal" role="toolbar" aria-label="Filter publications">
+        <div class="pub-filters" id="pub-filters">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="journal" type="button">Journal articles</button>
+          <button class="filter-btn" data-filter="working" type="button">Working papers</button>
+          <button class="filter-btn" data-filter="progress" type="button">In progress</button>
+          <button class="filter-btn" data-filter="chapter" type="button">Chapters</button>
+          <button class="filter-btn" data-filter="policy" type="button">Policy &amp; reports</button>
+        </div>
+        <div class="pub-search">
+          <span aria-hidden="true">⌕</span>
+          <input id="pub-search" type="search" placeholder="Search title, coauthor, journal, year…" aria-label="Search publications" />
+          <span class="pub-count" id="pub-count" aria-live="polite">31/31</span>
+        </div>
+      </div>
+
+      <div id="pub-list">
+        <!-- Journal articles (12) -->
+        <h3 class="pub-group" data-group="journal">Peer-reviewed journal articles · 12</h3>
+        <article id="pub-te2024" class="pub" data-kind="journal">
+          <div class="pub-year">2024</div>
+          <div><h4 class="pub-title">Worst-Case Equilibria in First-Price Auctions</h4><p class="pub-meta">with Helene Mass · <span class="venue">Theoretical Economics</span>, 19(1), 61–93 (2024)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.3982/te4555" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="te2024">BibTeX</button></div>
+        </article>
+        <article id="pub-jpube2022" class="pub" data-kind="journal">
+          <div class="pub-year">2022</div>
+          <div><h4 class="pub-title">Social Norms, Sanctions, and Conditional Entry in Markets with Externalities: Evidence from an Artefactual Field Experiment</h4><p class="pub-meta">with Tobias Riehm, Nicolas Fugger, Philippe Gillen, Peter Werner · <span class="venue">Journal of Public Economics</span>, 212, 104701 (2022)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1016/j.jpubeco.2022.104701" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="jpube2022">BibTeX</button></div>
+        </article>
+        <article id="pub-ms2022" class="pub" data-kind="journal">
+          <div class="pub-year">2022</div>
+          <div><h4 class="pub-title">Incomplete Contracts in Multi-period Procurement</h4><p class="pub-meta">with Martin Pollrich · <span class="venue">Management Science</span>, 68(7), 5146–5161 (2022)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1287/mnsc.2021.4123" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="ms2022">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="journal">
+          <div class="pub-year">2022</div>
+          <div><h4 class="pub-title">Information Design in Sequential Procurement</h4><p class="pub-meta">with Nicolas Fugger, Martin Pollrich · <span class="venue">Games and Economic Behavior</span>, 135, 79–85 (2022)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1016/j.geb.2022.05.013" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="geb2022">BibTeX</button></div>
+        </article>
+        <article id="pub-aej2020" class="pub" data-kind="journal">
+          <div class="pub-year">2020</div>
+          <div><h4 class="pub-title">Imitation Perfection — A Simple Rule to Prevent Discrimination in Procurement</h4><p class="pub-meta">with Helene Mass, Nicolas Fugger, Achim Wambach · <span class="venue">American Economic Journal: Microeconomics</span>, 12(3), 189–245 (2020)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1257/mic.20160250" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="aej2020">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="journal">
+          <div class="pub-year">2019</div>
+          <div><h4 class="pub-title">A Procurement Mechanism to Assign Refugee Quotas</h4><p class="pub-meta">sole author · <span class="venue">Journal of Institutional and Theoretical Economics</span>, 175(1), 53–57 (2019)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1628/jite-2019-0008" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="jite2019">BibTeX</button></div>
+        </article>
+        <article id="pub-tp2017" class="pub" data-kind="journal">
+          <div class="pub-year">2017</div>
+          <div><h4 class="pub-title">Bargaining in Spectrum Auctions: A Review of the German Auction in 2015</h4><p class="pub-meta">with Martin Bichler, Maarten Janssen · <span class="venue">Telecommunications Policy</span>, 41(5–6), 325–340 (2017)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1016/j.telpol.2017.01.005" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="tp2017">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="journal">
+          <div class="pub-year">2017</div>
+          <div><h4 class="pub-title">Pre-Auction or Post-Auction Qualification?</h4><p class="pub-meta">with Philippe Gillen, Alexander Rasch · <span class="venue">Economic Theory Bulletin</span>, 5(2), 139–150 (2017)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1007/s40505-016-0108-x" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="etb2017">BibTeX</button></div>
+        </article>
+        <article id="pub-rand2016" class="pub" data-kind="journal">
+          <div class="pub-year">2016</div>
+          <div><h4 class="pub-title">Procurement under Public Scrutiny: Auctions versus Negotiations</h4><p class="pub-meta">with Achim Wambach · <span class="venue">RAND Journal of Economics</span>, 47(4), 914–934 (2016)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1111/1756-2171.12159" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="rand2016">BibTeX</button></div>
+        </article>
+        <article id="pub-ee2015" class="pub" data-kind="journal">
+          <div class="pub-year">2015</div>
+          <div><h4 class="pub-title">Excess Information Acquisition in Auctions</h4><p class="pub-meta">with Alexander Rajko · <span class="venue">Experimental Economics</span>, 18(3), 335–355 (2015)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1007/s10683-014-9406-z" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="ee2015">BibTeX</button></div>
+        </article>
+        <article id="pub-et2014" class="pub" data-kind="journal">
+          <div class="pub-year">2014</div>
+          <div><h4 class="pub-title">Information Acquisition during a Descending Auction</h4><p class="pub-meta">with Achim Wambach · <span class="venue">Economic Theory</span>, 55(3), 731–751 (2014)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1007/s00199-013-0766-y" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="et2014">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="journal">
+          <div class="pub-year">2014</div>
+          <div><h4 class="pub-title">On the Strictly Descending Multi-Unit Auction</h4><p class="pub-meta">with Alexander Rasch, Achim Wambach · <span class="venue">Journal of Mathematical Economics</span>, 50, 79–85 (2014)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1016/j.jmateco.2013.10.009" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="jme2014">BibTeX</button></div>
+        </article>
+
+        <!-- Working papers (5) -->
+        <h3 class="pub-group" data-group="working">Working papers · 5</h3>
+        <article id="pub-stable" class="pub" data-kind="working">
+          <div class="pub-year">R&amp;R</div>
+          <div><h4 class="pub-title">Stable Contracts under Renegotiation</h4><p class="pub-meta">with Achim Wambach · revise &amp; resubmit, <span class="venue">Journal of Political Economy</span> · draft October 2026</p></div>
+          <div class="pub-links"><a class="plink" href="../papers/stable-contracts-under-renegotiation.pdf" target="_blank" rel="noopener">PDF</a><button class="plink bib-btn" type="button" data-bib="stable">BibTeX</button></div>
+        </article>
+        <article id="pub-avn" class="pub" data-kind="working">
+          <div class="pub-year">2025</div>
+          <div><h4 class="pub-title">Auctions vs. Negotiations: The Role of Communication in an Experiment with Procurement Managers</h4><p class="pub-meta">with Nicolas Fugger, Philippe Gillen, Gian-Marco Kokott, Tobias Riehm · <span class="venue">ZEW Discussion Paper</span> 25-039 (2025)</p></div>
+          <div class="pub-links"><a class="plink" href="https://www.zew.de/PU95635" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="avn">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="working">
+          <div class="pub-year">2024</div>
+          <div><h4 class="pub-title">An Efficient Dynamic Mechanism with Covert Information Acquisition</h4><p class="pub-meta">with Jasmina Simon · <span class="venue">ZEW Discussion Paper</span> 24-081 (2024)</p></div>
+          <div class="pub-links"><a class="plink" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5096641" target="_blank" rel="noopener">SSRN</a><button class="plink bib-btn" type="button" data-bib="covert2024">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="working">
+          <div class="pub-year">2019</div>
+          <div><h4 class="pub-title">Sequential Procurement with Limited Commitment</h4><p class="pub-meta">with Nicolas Fugger, Martin Pollrich · <span class="venue">ZEW Discussion Paper</span> 19-030 (2019)</p></div>
+          <div class="pub-links"><a class="plink" href="https://www.zew.de/publikationen/sequential-procurement-with-limited-commitment" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="seqproc">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="working">
+          <div class="pub-year">2015</div>
+          <div><h4 class="pub-title">Common Values and the Coase Conjecture: Inefficiencies in Frictionless Contract (Re-)Negotiation</h4><p class="pub-meta">with Achim Wambach · <span class="venue">VfS Annual Conference</span> (2015)</p></div>
+          <div class="pub-links"><a class="plink" href="https://hdl.handle.net/10419/113064" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="coase">BibTeX</button></div>
+        </article>
+
+        <!-- Work in progress (2) -->
+        <h3 class="pub-group" data-group="progress">Work in progress · 2</h3>
+        <article class="pub" data-kind="progress">
+          <div class="pub-year">···</div>
+          <div><h4 class="pub-title">Large Language Models and Dominant Strategies</h4><p class="pub-meta">with Jasmina Simon · work in progress</p></div>
+          <div class="pub-links"><a class="plink" href="../ai-econ-research/">AI Hub</a></div>
+        </article>
+        <article class="pub" data-kind="progress">
+          <div class="pub-year">···</div>
+          <div><h4 class="pub-title">Auctions for Green Investment</h4><p class="pub-meta">with Philip Zilke · work in progress</p></div>
+          <div class="pub-links"></div>
+        </article>
+
+        <!-- Book chapters (2) -->
+        <h3 class="pub-group" data-group="chapter">Book chapters · 2</h3>
+        <article class="pub" data-kind="chapter">
+          <div class="pub-year">2018</div>
+          <div><h4 class="pub-title" lang="de">Nachhaltige Geschäftsmodelle im Einkauf: Eine Fallstudie</h4><p class="pub-meta">with Florian Haas · in <span class="venue" lang="de">CSR und Geschäftsmodelle</span>, Springer Gabler, 363–376 (2018)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1007/978-3-662-52882-2_23" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="sustproc">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="chapter">
+          <div class="pub-year">2017</div>
+          <div><h4 class="pub-title">Bidding Complexities in the Combinatorial Clock Auction</h4><p class="pub-meta">with Stephan Knapek, Achim Wambach · in <span class="venue">Handbook of Spectrum Auction Design</span> (eds. M. Bichler, J. Goeree), Cambridge University Press, 731–747 (2017)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1017/9781316471609.034" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="ccauction">BibTeX</button></div>
+        </article>
+
+        <!-- Policy & reports (10) -->
+        <h3 class="pub-group" data-group="policy">Policy articles &amp; reports · 10</h3>
+        <article class="pub" data-kind="policy">
+          <div class="pub-year">2024</div>
+          <div><h4 class="pub-title" lang="de">Optimierung des Verhandlungsgebots auf dem Telekommunikationsmarkt</h4><p class="pub-meta">with Axel Ockenfels, Achim Wambach · <span class="venue">Wirtschaftsdienst</span>, 104(11), 794–799 (2024)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.2478/wd-2024-0202" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="wd2024">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="policy">
+          <div class="pub-year">2023</div>
+          <div><h4 class="pub-title" lang="de">Empfehlungen für das Marktdesign zur Befüllung der Gasspeicher</h4><p class="pub-meta">with Axel Ockenfels · <span class="venue">Wirtschaftsdienst</span>, 103(2), 105–111 (2023)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.2478/wd-2023-0032" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="wd2023">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="policy">
+          <div class="pub-year">2022</div>
+          <div><h4 class="pub-title" lang="de">Bewertung des Gasauktionsmodells</h4><p class="pub-meta">with Julius Ecke, Tim Höfer · <span class="venue">FES diskurs</span>, Friedrich-Ebert-Stiftung (2022)</p></div>
+          <div class="pub-links"><a class="plink" href="https://collections.fes.de/publikationen/ident/fes/19491" target="_blank" rel="noopener">Paper</a></div>
+        </article>
+        <article class="pub" data-kind="policy">
+          <div class="pub-year">2021</div>
+          <div><h4 class="pub-title">Electricity Market Design 2030–2050: Moving Towards Implementation</h4><p class="pub-meta">SynErgie project group · <span class="venue">Kopernikus project SynErgie</span>, white paper (2021)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.24406/fit-n-640928" target="_blank" rel="noopener">Paper</a></div>
+        </article>
+        <article class="pub" data-kind="policy">
+          <div class="pub-year">2021</div>
+          <div><h4 class="pub-title" lang="de">Stellungnahme zu Grundsätzen und Szenarien für die Bereitstellung der Mobilfunkfrequenzen</h4><p class="pub-meta">with Achim Wambach · <span class="venue">ZEW-Kurzexpertise 21-07</span>, for the Bundesnetzagentur (2021)</p></div>
+          <div class="pub-links"><a class="plink" href="https://www.zew.de/publikationen/stellungnahme-zu-grundsaetzen-und-szenarien-fuer-die-bereitstellung-der-mobilfunkfrequenzen" target="_blank" rel="noopener">Paper</a></div>
+        </article>
+        <article class="pub" data-kind="policy">
+          <div class="pub-year">2021</div>
+          <div><h4 class="pub-title" lang="de">Ein flexibles Vergütungskonzept für Mediziner hilft, Herdenimmunität gegen COVID-19 zu erreichen</h4><p class="pub-meta">with Marion Ott · <span class="venue">ZEW policy brief 21-03</span> (2021)</p></div>
+          <div class="pub-links"><a class="plink" href="https://www.zew.de/publikationen/ein-flexibles-verguetungskonzept-fuer-mediziner-hilft-herdenimmunitaet-gegen-covid-19-zu-erreichen" target="_blank" rel="noopener">Paper</a></div>
+        </article>
+        <article class="pub" data-kind="policy">
+          <div class="pub-year">2021</div>
+          <div><h4 class="pub-title">Electricity Spot Market Design 2030–2050</h4><p class="pub-meta">SynErgie project group · <span class="venue">Kopernikus project SynErgie</span>, white paper (2021)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.24406/fit-n-621457" target="_blank" rel="noopener">Paper</a></div>
+        </article>
+        <article class="pub" data-kind="policy">
+          <div class="pub-year">2019</div>
+          <div><h4 class="pub-title" lang="de">Die Regeln machen den Unterschied: Marktdesign</h4><p class="pub-meta">with Thilo Klein, Achim Wambach · <span class="venue" lang="de">Wirtschaftswissenschaftliches Studium (WiSt)</span>, 48(4), 22–28 (2019)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.15358/0340-1650-2019-4-22" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="wist2019">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="policy">
+          <div class="pub-year">2016</div>
+          <div><h4 class="pub-title" lang="de">Beschaffungskonflikte: Volkswagen und seine Zulieferer</h4><p class="pub-meta">with Nicolas Fugger, Philippe Gillen · <span class="venue">Wirtschaftsdienst</span>, 96(9), 626–627 (2016)</p></div>
+          <div class="pub-links"><a class="plink" href="https://doi.org/10.1007/s10273-016-2026-9" target="_blank" rel="noopener">Paper</a><button class="plink bib-btn" type="button" data-bib="wd2016">BibTeX</button></div>
+        </article>
+        <article class="pub" data-kind="policy">
+          <div class="pub-year">2013</div>
+          <div><h4 class="pub-title">Spectrum Aggregation Limits in Auctions with Spectrum below 1 GHz: The European Experience</h4><p class="pub-meta">with Stephan Knapek, Achim Wambach · <span class="venue">Report filed with the FCC</span> (2013)</p></div>
+          <div class="pub-links"><a class="plink" href="https://www.zew.de/PU78175" target="_blank" rel="noopener">Paper</a></div>
+        </article>
+      </div>
+
+      <p class="pub-empty" id="pub-empty" hidden>Empty set (∅). Even with unrestricted beliefs, nothing matches that query.</p>
+      <p style="margin-top: 22px;"><a class="text-link" href="https://scholar.google.com/citations?user=HYlvMhkAAAAJ" target="_blank" rel="noopener">All publications on Google Scholar →</a></p>
+    </section>
+
+    <!-- ============ ACT 8: TEACHING & IN THE MEDIA ============ -->
+    <div class="section-band">
+      <section class="section" id="teaching">
+        <div class="sec-head reveal">
+          <div>
+            <p class="sec-kicker">07 · Teaching &amp; Advising</p>
+            <h2 class="sec-title">Backward induction, <em>chalk included.</em></h2>
+          </div>
+          <p class="sec-sub">
+            From undergraduate game theory to executive negotiation rooms—and yes, usually Referee 2 (the constructive version).
+          </p>
+        </div>
+
+        <div class="chalk-showcase reveal">
+          <div class="chalk-frame" id="chalk-zoom" role="button" tabindex="0" aria-label="Inspect chalkboard full size">
+            <img src="assets/teaching-chalk.webp" width="1344" height="756" loading="lazy"
+              alt="Dark slate chalkboard with crisp chalk equations for Mechanism Design, optimal bidding b*(v), a Prisoner's Dilemma payoff matrix, Nash Equilibrium curve, and Die Regeln machen den Unterschied" />
+            <span class="chalk-tag">Click to inspect board</span>
+          </div>
+          <div>
+            <h3 class="mini-label" style="margin-top: 0;">Executive education</h3>
+            <p style="color: var(--ink-soft); line-height: 1.7;">
+              Teaching executives at <strong>BMW, BOSCH, Infineon, Schaeffler, Mann + Hummel, Cimpress,</strong> and
+              <strong>TWS Partners</strong> how to think backwards from the equilibrium—and why “splitting the difference”
+              is rarely a Nash equilibrium.
+            </p>
+            <h3 class="mini-label">Beyond the lecture hall</h3>
+            <p style="color: var(--ink-soft); line-height: 1.7;">
+              Liaison professor (<em>Vertrauensdozent</em>) for the Studienstiftung des deutschen Volkes; regular referee
+              for the AER, JPE, Econometrica, Management Science, and a dozen other journals (yes, I am usually Referee 2,
+              but the constructive version); co-organizer of the Virtual Market Design Seminar (2020–2024).
+            </p>
+          </div>
+        </div>
+
+        <div class="teach-grid">
+          <div class="teach-card reveal">
+            <h3 class="mini-label" style="margin-top: 0;">University of Münster</h3>
+            <ul class="course-list">
+              <li><span>Game Theory</span><span class="course-when">SS 2025</span></li>
+              <li><span>Introduction to Microeconomics</span><span class="course-when">WS 2025/26</span></li>
+              <li><span>Seminar: Experiments with AI</span><span class="course-when">WS 2025/26</span></li>
+              <li><span>Resource Economics</span><span class="course-when">WS 2023–26</span></li>
+              <li><span>Environmental Economics + Seminar</span><span class="course-when">SS 24, SS 25</span></li>
+              <li><span>Strategic Procurement</span><span class="course-when">WS 2024/25</span></li>
+            </ul>
+          </div>
+
+          <div class="teach-card reveal">
+            <h3 class="mini-label" style="margin-top: 0;">Prior teaching</h3>
+            <p style="color: var(--muted); font-size: 0.94rem; line-height: 1.65;">
+              Prior to Münster, I taught <strong>Market Design</strong>, <strong>Auction Theory</strong>, and
+              <strong>Game Theory</strong> across the Bachelor, Master, and PhD levels at the University of Mannheim
+              and the University of Cologne.
+            </p>
+          </div>
+
+          <div class="teach-card reveal">
+            <h3 class="mini-label" style="margin-top: 0;">PhD students &amp; alumni</h3>
+            <ul class="phd-list">
+              <li><strong>Philip Zilke</strong><span>since 2021</span></li>
+              <li><strong>Jasmina Simon</strong><span>since 2020</span></li>
+              <li><strong>Chang Liu</strong><span>2021–2025 → CUFE</span></li>
+              <li><strong>Tobias Riehm</strong><span>2017–2022 → consulting</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ IN THE MEDIA ============ -->
+    <section class="section" id="media">
+      <div class="sec-head reveal">
+        <div>
+          <p class="sec-kicker">08 · In the Media</p>
+          <h2 class="sec-title">Public <em>interventions.</em></h2>
+        </div>
+        <p class="sec-sub">
+          Occasional press commentary on 5G billion-euro bidding wars, energy market panics, vaccine incentives,
+          and why blaming “greed” is usually just a lazy substitute for fixing the market rules.
+        </p>
+      </div>
+
+      <div class="press-grid">
+        <div class="reveal">
+          <h3 class="mini-label" style="margin-top: 0;">German press · 15</h3>
+          <ul class="media-list">
+            <li><span class="outlet">Capital</span><span lang="de">Junge Elite 2021: Die Top 10 Nachwuchsökonomen</span></li>
+            <li><span class="outlet">Capital</span><span lang="de">Top 40 unter 40: Capital kürt die Junge Elite 2021</span></li>
+            <li><span class="outlet">Handelsblatt</span><span lang="de">Wie Prämien die Corona-Impfungen deutlich beschleunigen könnten</span></li>
+            <li><span class="outlet">Handelsblatt</span><span lang="de">Bieterschlacht der Telkoriesen</span></li>
+            <li><span class="outlet">FAZ</span><span lang="de">Von der Analyse zum Design der Märkte</span></li>
+            <li><span class="outlet">Süddeutsche</span><span lang="de">Finale im Milliardenspiel</span></li>
+            <li><span class="outlet">Süddeutsche</span><span lang="de">Mobiles Internet für alle, aber richtig</span></li>
+            <li><span class="outlet">Welt</span><span lang="de">„Kevin Kühnert hat das richtige Gespür“</span></li>
+            <li><span class="outlet">WiWo</span><span lang="de">Vorschlag von Ökonomen: So erreichen wir Herdenimmunität</span></li>
+            <li><span class="outlet">WiWo</span><span lang="de">Die Mär von der totalen Transparenz</span></li>
+            <li><span class="outlet">WiWo</span><span lang="de">Plötzlich nützlich — Der Volkswirt</span></li>
+            <li><span class="outlet">Tagesspiegel</span><span lang="de">Die Lizenz zum Schnellsurfen</span></li>
+            <li><span class="outlet">Tagesspiegel</span><span lang="de">Gasauktionen helfen nicht beim Sparen</span></li>
+            <li><span class="outlet">Börsen-Zeitung</span><span lang="de">Warum eine zeitnahe Mobilfunkauktion Vorzüge hat</span></li>
+            <li><span class="outlet">Bild</span><span lang="de">Was wurde eigentlich aus der 5G-Auktion?</span></li>
+          </ul>
+        </div>
+
+        <div class="reveal">
+          <h3 class="mini-label" style="margin-top: 0;">French press · 6</h3>
+          <ul class="media-list">
+            <li><span class="outlet">Le Monde</span><span lang="fr">« Dans une société qui utilise les enchères au quotidien, l’originalité des travaux de Paul Milgrom et Robert Wilson nous est précieuse »</span></li>
+            <li><span class="outlet">Les Échos</span><span lang="fr">Droits TV du football français : un coûteux hors-jeu</span></li>
+            <li><span class="outlet">Les Échos</span><span lang="fr">L’attribution des fréquences 5G, une déception sans surprise</span></li>
+            <li><span class="outlet">Les Échos</span><span lang="fr">Méthode d’attribution des fréquences 5G : des choix discutables</span></li>
+            <li><span class="outlet">Les Échos</span><span lang="fr">Allemagne : ces enchères 5G qui n’en finissent plus…</span></li>
+            <li><span class="outlet">Les Échos</span><span lang="fr">En Allemagne, la 5G a déjà rapporté plus de 5 milliards</span></li>
+          </ul>
+
+          <div class="media-quote">
+            <p>“Die Regeln machen den Unterschied.” (The rules make the difference.)</p>
+            <span>— The one takeaway I have been trying to sneak into every article since 2019.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACT 9: CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="sec-head reveal">
+        <div>
+          <p class="sec-kicker">09 · Contact</p>
+          <h2 class="sec-title">Repeated games <em>preferred.</em></h2>
+        </div>
+      </div>
+
+      <div class="contact-hero reveal">
+        <p>For academic collaborations, keynote talks, or consulting inquiries:</p>
+        <a class="contact-email" href="mailto:vitali.gretschko@wiwi.uni-muenster.de">vitali.gretschko@<wbr>wiwi.uni-muenster.de</a>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div>
+          <h3 class="mini-label" style="margin-top: 0;">Office</h3>
+          <p style="color: var(--ink-soft);">
+            Chair of Sustainable Market Design<br>
+            University of Münster<br>
+            Am Stadtgraben 9, Room 7<br>
+            48143 Münster, Germany<br>
+            <a class="text-link" href="tel:+492518325007">+49 251 83-25007</a>
+          </p>
+        </div>
+        <div>
+          <h3 class="mini-label" style="margin-top: 0;">Profiles</h3>
+          <p class="profile-links">
+            <a class="text-link" href="https://scholar.google.com/citations?user=HYlvMhkAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+            <a class="text-link" href="https://ideas.repec.org/f/pgr766.html" target="_blank" rel="noopener">RePEc / IDEAS</a>
+            <a class="text-link" href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=1953711" target="_blank" rel="noopener">SSRN</a>
+            <a class="text-link" href="https://www.linkedin.com/in/vitali-gretschko/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="text-link" href="https://github.com/vgretschko" target="_blank" rel="noopener">GitHub</a>
+            <a class="text-link" href="https://www.wiwi.uni-muenster.de/sumade/en/team/vitali-gretschko" target="_blank" rel="noopener">University profile</a>
+          </p>
+        </div>
+        <div>
+          <h3 class="mini-label" style="margin-top: 0;">Curriculum vitae</h3>
+          <p style="color: var(--muted);">The unabridged version: every paper, grant, talk, and committee since 2002.</p>
+          <a class="btn btn-solid" href="../Supporting%20Documents/CV.pdf" download>Download CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <p class="footer-name">Vitali Gretschko <span>· Professor of Economics, University of Münster</span></p>
+        <nav class="footer-nav" aria-label="Site versions and legal">
+          <a href="../simple/">Straight up</a>
+          <a href="../fancy/">Fancy schmancy</a>
+          <a href="../office/">Old school (1994)</a>
+          <a href="../?choose">Choose a view</a>
+          <a href="../impressum.html">Impressum &amp; Privacy</a>
+          <a href="https://github.com/vgretschko/vgretschko.github.io" target="_blank" rel="noopener">Source</a>
+        </nav>
+      </div>
+      <p class="footer-note">
+        © <span id="year">2026</span> Vitali Gretschko · Zero cookies, zero trackers, strictly dominant privacy.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Monograph Reader Modal -->
+  <div class="modal-backdrop" id="mono-modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mono-modal-title">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close">×</button>
+      <div class="mono-modal-grid">
+        <img id="mm-img" alt="" />
+        <div>
+          <p class="mono-venue" id="mm-venue"></p>
+          <h3 id="mono-modal-title" style="margin: 6px 0 6px; font: 600 1.85rem/1.1 var(--serif);"></h3>
+          <p id="mm-authors" style="margin: 0 0 16px; color: var(--muted);"></p>
+          <p id="mm-abs" style="margin: 0 0 22px; color: var(--ink-soft); line-height: 1.7;"></p>
+          <div class="mono-actions">
+            <a class="btn btn-solid" id="mm-link" href="#" target="_blank" rel="noopener">Open Paper →</a>
+            <button class="btn btn-outline bib-btn" id="mm-bib" type="button" data-bib="">Copy BibTeX</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chalkboard / Image Lightbox Modal -->
+  <div class="modal-backdrop" id="lightbox-modal" hidden>
+    <div class="modal-box" style="width: min(1140px, 100%); padding: 14px;" role="dialog" aria-modal="true" aria-label="Full resolution image inspection">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close">×</button>
+      <img id="lb-img" alt="" style="width: 100%; border-radius: 12px;" />
+      <p id="lb-cap" style="margin: 12px 6px 4px; font: 500 0.82rem/1.4 var(--mono); color: var(--muted);"></p>
+    </div>
+  </div>
+
+  <!-- Command Palette -->
+  <div class="modal-backdrop" id="palette-modal" hidden>
+    <div class="palette" role="dialog" aria-modal="true" aria-label="Quick navigation">
+      <div class="palette-input-row">
+        <span aria-hidden="true">⌕</span>
+        <input id="palette-input" type="text" placeholder="Jump to a section, paper, dead historical figure, or view…" autocomplete="off" spellcheck="false" />
+        <kbd>ESC</kbd>
+      </div>
+      <ul class="palette-list" id="palette-list" role="listbox" aria-label="Commands"></ul>
+      <div class="palette-foot">
+        <kbd>↑↓</kbd> navigate <kbd>↵</kbd> run · press <kbd>⌘K</kbd> anytime
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="studio.js?v=2" defer></script>
+</body>
+
+</html>
