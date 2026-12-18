@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Postliste</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6ef;color:#143f36;font:16px/1.45 system-ui,sans-serif}
+main{max-width:620px;margin:auto;padding:20px 16px 70px}
+header,nav,.line,label{display:flex;align-items:center;gap:12px}
+header{margin:10px 0 16px}
+h1{font: bold 34px Georgia,serif;margin:0;letter-spacing:-1px}
+svg{transform:rotate(-9deg)}
+section{position:sticky;top:0;background:#f8f6ef;padding:8px 0 12px;z-index:1}
+.line{justify-content:space-between;font-size:15px}
+#track{height:7px;background:#dfe4da;border-radius:10px;margin:9px 0 16px}
+#fill{height:100%;border-radius:inherit;background:#238164}
+button,input{font:inherit;color:inherit;touch-action:manipulation}
+button{border:none;background:none;cursor:pointer;font-weight:600}
+nav{background:#e8eae1;border-radius:13px;padding:4px;gap:2px}
+nav button{flex:1;padding:10px 0;font-size:15px;border-radius:10px}
+button[aria-pressed=true]{background:#154f40;color:white}
+#q{width:100%;padding:11px 14px;border:1px solid #d5d9cd;border-radius:12px;margin:0 0 10px;background:white}
+small,p{font-size:14px;color:#51665e}
+p{margin:4px 0 16px}
+h2{font-size:14px;letter-spacing:1.6px;text-transform:uppercase;margin:20px 0 10px}
+label{background:#fff;margin-bottom:9px;border-radius:15px;border:1px solid #e4e3d9;padding:16px 13px;cursor:pointer;touch-action:manipulation}
+label:has(:checked){background:#e7f1e7;color:#49665a}
+input[type=checkbox]{width:28px;height:28px;flex:none;accent-color:#17674e;margin:0}
+label span{flex:1;overflow-wrap:anywhere}
+label b{display:block;font-size:17px;margin-bottom:3px}
+label small{display:block;font-size:15px}
+i{font:13px system-ui;color:#667970;align-self:flex-start}
+aside{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#143f36;color:white;padding:13px 20px;white-space:nowrap;border-radius:16px;z-index:2}
+aside button{color:#ffe59d;padding:7px}
+[hidden]{display:none}
+</style>
+<main>
+<header><svg width="44" height="38" viewBox="0 0 44 38" aria-hidden="true"><rect x="2" y="7" width="40" height="28" rx="4" fill="#ffe4c8" stroke="#984125" stroke-width="2"/><path d="M3 9L22 24 41 9" stroke="#984125" stroke-width="2" fill="none"/><circle cx="34" cy="8" r="8" fill="#b84a31"/><path d="m30 8 3 3 5-6" fill="none" stroke="white" stroke-width="2"/></svg><h1>Postliste</h1></header>
+<p id="info">Wähle die Markdown-Datei mit den Adressen aus. Die Liste und deine Häkchen bleiben auf diesem Gerät im aktuellen Browser.</p><label id="pick">Adressliste öffnen<input id="file" type="file" style="position:absolute;width:1px;height:1px;opacity:0"></label>
+<div id="app" hidden>
+<section>
+<div class="line" aria-live="polite"><b id="count"></b><span id="left"></span></div>
+<div id="track"><div id="fill"></div></div>
+<input type="search" id="q" placeholder="Name, Straße oder Ort suchen" aria-label="Liste durchsuchen">
+<nav><button aria-pressed="true">Alle</button><button aria-pressed="false">Offen</button><button aria-pressed="false">Erledigt</button></nav>
+</section>
+<p id="note">Zum Abhaken auf einen Eintrag tippen. Häkchen bleiben in diesem Browser gespeichert.</p>
+<div id="rows"></div>
+<p>(?) bedeutet, dass die Handschrift nicht eindeutig war.</p>
+<aside hidden><span></span> <button>Rückgängig</button></aside>
+<button id="clear" style="padding:14px 0">Liste von diesem Gerät entfernen</button></div></main>
+<script>
+const $=s=>document.querySelector(s), keyName='postliste-local-v1',buttons=[...document.querySelectorAll('nav button')];
+const source=keyName+'-source';
+function parse(txt){
+ const data=[];
+ for(const line of txt.split(/\r?\n/)){
+ if(/^\|\s*\d/.test(line)){
+ const row=line.split('|').slice(1,6).map(v=>v.trim().replaceAll('**',''));
+ if(row[1]&&row[2])data.push(row);
+ }else if(/^- \[[xX ]\] /.test(line)){
+ const [name,detail]=line.slice(6).split(' – ');
+ data.push(['p'+data.length,name,detail||'Persönliche Übergabe']);
+ }}
+ if(!data.length)throw Error();
+ return data
+}
+function start(data){
+$('#pick').hidden=true;
+let mode=0,done=new Set(),timer;
+function warn(){$('#note').textContent='Speichern nicht möglich. Die Häkchen bleiben nur bis zum Schließen der Seite erhalten.'}
+function load(){try{done=new Set(JSON.parse(localStorage.getItem(keyName)||'[]'))}catch{warn()}}
+load();
+function update(){
+const n=done.size;
+$('#count').textContent=n+' von '+data.length+' erledigt';
+$('#left').textContent=n===data.length?'Alles geschafft!':(data.length-n)+' offen';
+$('#fill').style.width=n/data.length*100+'%';
+const term=$('#q').value.trim().toLowerCase();
+let last='',visible=0;
+for(const r of data){
+const checked=done.has(r[0]),show=(!mode||checked===(mode===2))&&r.join(' ').toLowerCase().includes(term);
+r.el.hidden=!show;r.input.checked=checked;
+if(show){visible++;last=r.group}
+}
+for(const h of document.querySelectorAll('h2'))h.hidden=!data.some(r=>r.group===h.id&&!r.el.hidden);
+$('#empty').hidden=!!visible;
+$('#empty').textContent=term?'Keine Treffer.':mode===1?'Alles erledigt!':'Noch keine Einträge abgehakt.';
+}
+function toggle(r,undo=false){
+const id=r[0],on=!done.has(id);
+if(on)done.add(id);else done.delete(id);
+try{localStorage.setItem(keyName,JSON.stringify([...done]))}catch{warn()}
+update();
+clearTimeout(timer);$('aside').hidden=undo;
+if(!undo){
+$('aside span').textContent=on?'Abgehakt':'Wieder offen';
+$('aside button').onclick=()=>toggle(r,true);
+timer=setTimeout(()=>$('aside').hidden=true,3500)
+}}
+function add(parent,tag,t){const e=document.createElement(tag);parent.append(e);if(t)e.textContent=t;return e}
+for(const r of data){
+const [id,name,street,city,country]=r;
+r.group=id.startsWith('p')?'hand':'post';
+if(!$('#'+r.group))add($('#rows'),'h2',r.group==='hand'?'Persönlich übergeben':'Per Post').id=r.group;
+const label=r.el=add($('#rows'),'label');
+const box=r.input=add(label,'input');box.type='checkbox';box.onchange=()=>toggle(r);
+const span=add(label,'span');add(span,'b',name);add(span,'small',street);
+if(city)add(span,'small',[city,country].filter(Boolean).join(', '));
+if(r.group==='post')add(label,'i',id);
+}
+add($('#rows'),'p').id='empty';
+buttons.forEach((b,i)=>b.onclick=()=>{mode=i;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));update();window.scrollTo(0,0)});
+$('#q').oninput=()=>{update();window.scrollTo(0,0)};
+window.addEventListener('storage',e=>{if(e.key===keyName){load();update()}});
+update();$('#info').hidden=true;$('#app').hidden=false;
+}
+$('#file').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{
+ const data=parse(await file.text());
+ let saved=false;
+ try{localStorage.removeItem(keyName);localStorage.setItem(source,JSON.stringify(data));saved=true}catch{}
+ start(data);
+ if(!saved)$('#note').textContent='Liste kann hier nicht dauerhaft gespeichert werden.';
+ }catch{$('#info').textContent='Keine Anschriften erkannt. Bitte die Markdown-Datei auswählen.';e.target.value=''}
+};
+$('#clear').onclick=()=>{
+ if(confirm('Liste und alle Häkchen in diesem Browser löschen?')){
+ try{localStorage.removeItem(source);localStorage.removeItem(keyName)}catch{}
+ location.reload()
+ }};
+try{const saved=localStorage.getItem(source);if(saved)start(JSON.parse(saved))}catch{}
+</script></html>
